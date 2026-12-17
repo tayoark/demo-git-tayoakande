@@ -90,8 +90,8 @@ Quand il ne faut pas rebaser : jamais sur des commits déjà partagés (poussés
 
 
 ## Étape 3 - Prédiction
-- Prédiction : 
-- Écart : 
+- Prédiction : pas écrite avant la commande.
+- Résultat : [origin/main], la branche distante suivie par main, enregistrée par -u.
 
 ### git remote -v
 ```
