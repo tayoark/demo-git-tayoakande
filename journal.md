@@ -203,3 +203,7 @@ Applied autostash.
 Everything up-to-date
 ```
 - Il fallait corriger le message à l’étape 10, avant le premier push de X.
+
+## TP 05 - Étape 18
+- Commit : https://github.com/tayoark/demo-git-tayoakande/commit/eb280d6e197f59554977dd7c763da3b86b13aae2
+- Issue : https://github.com/tayoark/demo-git-tayoakande/issues/1
